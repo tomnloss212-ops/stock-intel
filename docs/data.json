@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:56:32.222431Z",
+  "generated_at": "2026-12-05T14:59:36.094650Z",
   "stocks": {
     "TSEM": {
       "ticker": "TSEM",
@@ -19,17 +19,16 @@
         "current_price": 454.5,
         "52w_high": 912.7,
         "52w_low": 337.0,
-        "rsi_14": 48.21,
-        "ema_20": 461.56,
-        "ema_50": 529.43,
+        "rsi_14": 45.79,
+        "ema_20": 460.88,
+        "ema_50": 526.49,
         "macd": {
-          "macd": -29.411,
-          "signal": -39.6215,
-          "histogram": 10.2104
+          "macd": -26.6148,
+          "signal": -37.0201,
+          "histogram": 10.4053
         },
-        "data_points_used": 124,
+        "data_points_used": 125,
         "recent_closes": [
-          552.0,
           524.5,
           560.0,
           594.4,
@@ -58,13 +57,14 @@
           437.9,
           453.2,
           450.8,
-          468.9
+          468.9,
+          454.5
         ]
       },
       "report_title": "דוח רבעון 3 לשנת 2026",
       "analysis": null,
       "errors": [
-        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhWfVi3rUu2gFW33C6u2, path: /v1/messages, type: invalid_request_error)"
+        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chin7ATPp59kcqoRdEJcA, path: /v1/messages, type: invalid_request_error)"
       ]
     },
     "LUMI": {
@@ -79,17 +79,16 @@
         "current_price": 73.57,
         "52w_high": 80.98,
         "52w_low": 64.89,
-        "rsi_14": 53.61,
-        "ema_20": 73.08,
-        "ema_50": 73.43,
+        "rsi_14": 51.23,
+        "ema_20": 73.13,
+        "ema_50": 73.44,
         "macd": {
-          "macd": -0.1613,
-          "signal": -0.3156,
-          "histogram": 0.1544
+          "macd": -0.1055,
+          "signal": -0.2736,
+          "histogram": 0.1681
         },
-        "data_points_used": 124,
+        "data_points_used": 125,
         "recent_closes": [
-          75.23,
           74.55,
           74.76,
           71.28,
@@ -118,13 +117,14 @@
           72.61,
           74.36,
           72.1,
-          74.24
+          74.24,
+          73.57
         ]
       },
       "report_title": "מצגת דוחות כספיים רבעון 3 2026",
       "analysis": null,
       "errors": [
-        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhWh2ZDbKWyHdRbZ9pmA, path: /v1/messages, type: invalid_request_error)"
+        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chin8pbbwcjkjxZj8Zf6G, path: /v1/messages, type: invalid_request_error)"
       ]
     },
     "TEVA": {
@@ -139,17 +139,16 @@
         "current_price": 130.7,
         "52w_high": 144.4,
         "52w_low": 88.6,
-        "rsi_14": 52.54,
-        "ema_20": 132.1,
-        "ema_50": 127.82,
+        "rsi_14": 48.78,
+        "ema_20": 131.97,
+        "ema_50": 127.93,
         "macd": {
-          "macd": 0.4869,
-          "signal": 1.4341,
-          "histogram": -0.9472
+          "macd": 0.3427,
+          "signal": 1.2158,
+          "histogram": -0.8731
         },
-        "data_points_used": 124,
+        "data_points_used": 125,
         "recent_closes": [
-          124.1,
           123.2,
           122.5,
           126.1,
@@ -178,7 +177,8 @@
           130.9,
           127.7,
           131.0,
-          132.9
+          132.9,
+          130.7
         ]
       },
       "report_title": null,
@@ -203,17 +203,16 @@
         "current_price": 68.51,
         "52w_high": 104.5,
         "52w_low": 27.07,
-        "rsi_14": 73.57,
-        "ema_20": 55.28,
-        "ema_50": 55.57,
+        "rsi_14": 74.41,
+        "ema_20": 56.54,
+        "ema_50": 56.08,
         "macd": {
-          "macd": 1.5014,
-          "signal": -0.0475,
-          "histogram": 1.5489
+          "macd": 2.3509,
+          "signal": 0.4322,
+          "histogram": 1.9188
         },
-        "data_points_used": 124,
+        "data_points_used": 125,
         "recent_closes": [
-          52.64,
           52.43,
           54.47,
           50.84,
@@ -242,7 +241,8 @@
           55.7,
           58.2,
           61.19,
-          67.62
+          67.62,
+          68.51
         ]
       },
       "report_title": null,
@@ -267,17 +267,16 @@
         "current_price": 149.1,
         "52w_high": 292.7,
         "52w_low": 97.4,
-        "rsi_14": 64.67,
-        "ema_20": 129.57,
-        "ema_50": 138.43,
+        "rsi_14": 63.98,
+        "ema_20": 131.43,
+        "ema_50": 138.85,
         "macd": {
-          "macd": 0.3495,
-          "signal": -4.22,
-          "histogram": 4.5695
+          "macd": 1.7851,
+          "signal": -3.019,
+          "histogram": 4.8041
         },
-        "data_points_used": 124,
+        "data_points_used": 125,
         "recent_closes": [
-          144.2,
           141.0,
           143.9,
           137.4,
@@ -306,13 +305,14 @@
           131.7,
           142.2,
           142.7,
-          149.8
+          149.8,
+          149.1
         ]
       },
       "report_title": "מצגת משקיעים רבעון 3 2026 מתוקנת - טעות סופר בכותרת המשנה בשקף מס' 15.",
       "analysis": null,
       "errors": [
-        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhWmc6wZaTRDCdy9LFcr, path: /v1/messages, type: invalid_request_error)"
+        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChinDZXdXHNPvByamJUsC, path: /v1/messages, type: invalid_request_error)"
       ]
     }
   }
