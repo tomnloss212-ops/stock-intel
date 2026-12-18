@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T20:12:13.648249Z",
+  "generated_at": "2026-12-18T11:50:42.728498Z",
   "stocks": {
     "TSEM": {
       "ticker": "TSEM",
       "name": "Tower Semiconductor",
       "name_he": "טאואר סמיקונדקטור",
       "official_price": {
-        "price_ils": 485.7,
-        "change_percent": 7.5,
-        "as_of": "17/12/2026\n15",
+        "price_ils": null,
+        "change_percent": 2.2,
+        "as_of": "18/12/2026 13:35",
         "source": "maya.tase.co.il (official TASE disclosure system)",
         "delayed_minutes": 15
       },
@@ -16,20 +16,19 @@
         "symbol": "TSEM.TA",
         "currency": "ILS",
         "exchange": "Tel Aviv",
-        "current_price": 485.7,
+        "current_price": 494.1,
         "52w_high": 912.7,
         "52w_low": 337.0,
-        "rsi_14": 55.46,
-        "ema_20": 446.27,
-        "ema_50": 498.47,
+        "rsi_14": 56.81,
+        "ema_20": 450.83,
+        "ema_50": 498.29,
         "macd": {
-          "macd": -13.1408,
-          "signal": -23.2196,
-          "histogram": 10.0788
+          "macd": -7.9838,
+          "signal": -20.1704,
+          "histogram": 12.1866
         },
         "data_points_used": 125,
         "recent_closes": [
-          457.2,
           471.0,
           486.0,
           490.0,
@@ -58,13 +57,14 @@
           445.0,
           424.5,
           451.8,
-          485.7
+          485.7,
+          494.1
         ]
       },
       "report_title": "דוח רבעון 3 לשנת 2026",
       "analysis": null,
       "errors": [
-        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci7ueqiKG5pi1EncqYUfa, path: /v1/messages, type: invalid_request_error)"
+        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci99Dm3Tp3qrgGGURhpsL, path: /v1/messages, type: invalid_request_error)"
       ]
     },
     "LUMI": {
@@ -76,20 +76,19 @@
         "symbol": "LUMI.TA",
         "currency": "ILS",
         "exchange": "Tel Aviv",
-        "current_price": 73.91,
+        "current_price": 73.32,
         "52w_high": 80.98,
         "52w_low": 64.89,
-        "rsi_14": 50.99,
-        "ema_20": 73.71,
-        "ema_50": 73.62,
+        "rsi_14": 48.77,
+        "ema_20": 73.67,
+        "ema_50": 73.61,
         "macd": {
-          "macd": 0.2389,
-          "signal": 0.1338,
-          "histogram": 0.1051
+          "macd": 0.1754,
+          "signal": 0.1422,
+          "histogram": 0.0332
         },
         "data_points_used": 125,
         "recent_closes": [
-          73.18,
           72.9,
           75.48,
           73.71,
@@ -118,13 +117,14 @@
           75.75,
           73.69,
           73.95,
-          73.91
+          73.91,
+          73.32
         ]
       },
       "report_title": "מצגת דוחות כספיים רבעון 3 2026",
       "analysis": null,
       "errors": [
-        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci7ugbLBhKXPtRt7Af87Z, path: /v1/messages, type: invalid_request_error)"
+        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci99FVfJxz7xPFBS481Df, path: /v1/messages, type: invalid_request_error)"
       ]
     },
     "TEVA": {
@@ -136,20 +136,19 @@
         "symbol": "TEVA.TA",
         "currency": "ILS",
         "exchange": "Tel Aviv",
-        "current_price": 131.3,
+        "current_price": 130.8,
         "52w_high": 144.4,
         "52w_low": 88.6,
-        "rsi_14": 51.62,
-        "ema_20": 130.6,
-        "ema_50": 128.33,
+        "rsi_14": 50.6,
+        "ema_20": 130.62,
+        "ema_50": 128.42,
         "macd": {
-          "macd": -0.1838,
-          "signal": -0.2276,
-          "histogram": 0.0438
+          "macd": -0.1347,
+          "signal": -0.2092,
+          "histogram": 0.0745
         },
         "data_points_used": 125,
         "recent_closes": [
-          133.0,
           135.8,
           134.9,
           135.4,
@@ -178,7 +177,8 @@
           127.8,
           133.3,
           132.5,
-          131.3
+          131.3,
+          130.8
         ]
       },
       "report_title": null,
@@ -190,9 +190,9 @@
       "name": "Doral Renewable Energy",
       "name_he": "דוראל אנרגיה",
       "official_price": {
-        "price_ils": 69.98,
-        "change_percent": 3.05,
-        "as_of": "17/12/2026\n15",
+        "price_ils": null,
+        "change_percent": -2.0,
+        "as_of": "18/12/2026 13:36",
         "source": "maya.tase.co.il (official TASE disclosure system)",
         "delayed_minutes": 15
       },
@@ -200,20 +200,19 @@
         "symbol": "DORL.TA",
         "currency": "ILS",
         "exchange": "Tel Aviv",
-        "current_price": 69.98,
+        "current_price": 69.08,
         "52w_high": 104.5,
-        "52w_low": 28.4,
-        "rsi_14": 69.91,
-        "ema_20": 62.64,
-        "ema_50": 59.25,
+        "52w_low": 30.0,
+        "rsi_14": 67.17,
+        "ema_20": 63.25,
+        "ema_50": 59.64,
         "macd": {
-          "macd": 3.7148,
-          "signal": 3.0571,
-          "histogram": 0.6577
+          "macd": 3.7595,
+          "signal": 3.1974,
+          "histogram": 0.5621
         },
         "data_points_used": 125,
         "recent_closes": [
-          57.74,
           58.7,
           58.27,
           57.2,
@@ -242,7 +241,8 @@
           66.0,
           65.97,
           67.91,
-          69.98
+          69.98,
+          69.08
         ]
       },
       "report_title": null,
@@ -254,9 +254,9 @@
       "name": "Nofar Energy",
       "name_he": "נופר אנרג'י",
       "official_price": {
-        "price_ils": 152.2,
-        "change_percent": 0.4,
-        "as_of": "17/12/2026\n15",
+        "price_ils": null,
+        "change_percent": 2.63,
+        "as_of": "18/12/2026 13:37",
         "source": "maya.tase.co.il (official TASE disclosure system)",
         "delayed_minutes": 15
       },
@@ -264,20 +264,19 @@
         "symbol": "NOFR.TA",
         "currency": "ILS",
         "exchange": "Tel Aviv",
-        "current_price": 152.2,
+        "current_price": 151.7,
         "52w_high": 292.7,
         "52w_low": 100.7,
-        "rsi_14": 62.61,
-        "ema_20": 138.67,
-        "ema_50": 140.03,
+        "rsi_14": 62.08,
+        "ema_20": 139.91,
+        "ema_50": 140.52,
         "macd": {
-          "macd": 4.6661,
-          "signal": 2.3555,
-          "histogram": 2.3105
+          "macd": 5.0778,
+          "signal": 2.8993,
+          "histogram": 2.1785
         },
         "data_points_used": 125,
         "recent_closes": [
-          129.5,
           131.2,
           136.5,
           136.9,
@@ -306,13 +305,14 @@
           144.7,
           148.8,
           151.6,
-          152.2
+          152.2,
+          151.7
         ]
       },
       "report_title": "מצגת משקיעים רבעון 3 2026 מתוקנת - טעות סופר בכותרת המשנה בשקף מס' 15.",
       "analysis": null,
       "errors": [
-        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci7umkYiJ6LVgGVq85fh8, path: /v1/messages, type: invalid_request_error)"
+        "ai_analysis: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci99LYtvDvS5SbmT3mvpb, path: /v1/messages, type: invalid_request_error)"
       ]
     }
   }
